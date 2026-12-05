@@ -3,8 +3,18 @@
   "id": "dontstealmyswag.47InvincibleInHimmelstein",
   "name": "47 Invincible In Himmelstein",
   "description": "Take no damage in Himmelstein. To be used alongside free-roam mod.",
-  "authors": ["dontstealmyswag"],
+  "authors": [
+    "dontstealmyswag"
+  ],
   "frameworkVersion": "2.33.45",
   "version": "0.1.0",
-  "contentFolders": ["content"]
+  "contentFolders": [
+    "content"
+  ],
+  "requirements": [
+    "dontstealmyswag.HimmelsteinFreeRoam"
+  ],
+  "loadAfter": [
+    "dontstealmyswag.HimmelsteinFreeRoam"
+  ]
 }
